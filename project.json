@@ -1,0 +1,8 @@
+{
+  "engine": "cocos-creator-js",
+  "packages": "packages",
+  "name": "cocosSingleton",
+  "id": "3a17ac7c-4971-4da1-a1f6-cb5f661caea5",
+  "version": "2.4.10",
+  "isNew": false
+}
