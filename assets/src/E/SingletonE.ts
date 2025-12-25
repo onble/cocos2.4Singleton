@@ -1,8 +1,7 @@
 export function singletonE<T>(target: new () => T) {
-    let instance: object | null = null;
+    let instance: T | null = null;
     Object.defineProperty(target, 'getInstance', {
-        value: () => {
-            // @ts-ignore
+        value: (): T => {
             return instance || (instance = new target());
         },
     });
