@@ -58,7 +58,7 @@
     "_groupIndex": 0,
     "groupIndex": 0,
     "autoReleaseAssets": false,
-    "_id": "a90Of2GalGjrgo/mMC9leC"
+    "_id": "2ab41f34-dd0b-458c-9eca-7eed4bc0e918"
   },
   {
     "__type__": "cc.Node",
@@ -82,6 +82,9 @@
       },
       {
         "__id__": 7
+      },
+      {
+        "__id__": 8
       }
     ],
     "_prefab": null,
@@ -283,5 +286,15 @@
     },
     "_enabled": true,
     "_id": "a5r1IB4RdNHpU1FtgY5q7l"
+  },
+  {
+    "__type__": "61dd09AT8dB058YWxZYOWWP",
+    "_name": "",
+    "_objFlags": 0,
+    "node": {
+      "__id__": 2
+    },
+    "_enabled": true,
+    "_id": "4etOkkPXRHEYxytxWY455z"
   }
 ]
