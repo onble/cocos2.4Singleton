@@ -85,6 +85,9 @@
       },
       {
         "__id__": 8
+      },
+      {
+        "__id__": 9
       }
     ],
     "_prefab": null,
@@ -296,5 +299,15 @@
     },
     "_enabled": true,
     "_id": "4etOkkPXRHEYxytxWY455z"
+  },
+  {
+    "__type__": "f5f856AVutNiZ3t8HgwExgK",
+    "_name": "",
+    "_objFlags": 0,
+    "node": {
+      "__id__": 2
+    },
+    "_enabled": true,
+    "_id": "23TzQSupxHTpd0iO0wzp+J"
   }
 ]
