@@ -5,7 +5,7 @@ import { SingleFunc } from "./SingletonG";
 const { ccclass, property } = cc._decorator;
 
 @ccclass
-export class UseF extends cc.Component {
+export class UseG extends cc.Component {
     public onLoad(): void {
         const MyClass = SingleFunc(class ATest {
             /**
